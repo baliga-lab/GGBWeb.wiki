@@ -6,7 +6,9 @@ This document describes standard formats for tracks and modules to be uploaded b
 
 GGBweb provides a small collection of verified tracks. This server-side data is stored in MongoDB collections with the following structure:
 
- asasasas
+    GGBweb_collection {
+    _id: int,
+    }
 
 ## Client-side
 
