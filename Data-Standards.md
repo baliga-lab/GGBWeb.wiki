@@ -7,6 +7,7 @@ This document describes standard formats for tracks and modules that can be uplo
 ## Server-side
 
 GGBweb provides a small collection of verified track data. These data are located in server-side MongoDB collections with the following structure:
+
     {
     _id: <ObjectID>,
     name: text,
