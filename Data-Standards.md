@@ -1,4 +1,4 @@
-This document describes standard formats for tracks and modules that are provided by GGBweb or 
+This document describes standard formats for tracks and modules to be uploaded by users or included by default in GGBweb.
 
 # Data Tracks
 
@@ -13,4 +13,8 @@ GGBweb provides a small collection of verified tracks. This server-side data is 
 GGBweb also provides services for users to upload custom data tracks. These data can be specified in a tab delimited text with the following format
 
 # Modules
+
+## Server-side
+
+## Client-side
 
